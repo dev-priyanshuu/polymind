@@ -155,3 +155,8 @@ Once backend is running: **http://localhost:8000/docs**
 ---
 
 > Phase 2 (Truth Engine + Debate Mode) starts after 20 real users have tested Phase 1.
+
+
+---
+
+Built by [Priyanshu Shukla](https://www.linkedin.com/in/priyanshu-shukla1217).
